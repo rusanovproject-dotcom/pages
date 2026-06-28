@@ -1,0 +1,13 @@
+Create a square 1:1 VK Ads feed background image, photorealistic warm editorial style.
+
+Theme: a psychologist wants to write useful posts without becoming a blogger.
+
+Scene: a real Russian female psychologist, 35-45, warm, intelligent, credible, sits at a small desk in a cozy consultation office. She has a notebook with session insights, a laptop open with a clean blank content draft, a cup of tea, books, warm lamp light. She looks calm and relieved, as if writing content became simple and human.
+
+Visual metaphor: her handwritten notes gently transform into a few clean blank social post cards floating near the laptop. No readable text, no letters, no numbers, no logos. Keep it natural, not sci-fi.
+
+Composition: square crop, room for a large centered Russian headline. The headline will be added later. Keep the central area calm and slightly dark. Do not generate any text.
+
+Mood: simple, warm, premium, human, not corporate, not influencer, not stock photo.
+
+Avoid: readable text, letters, numbers, logos, VK logo, watermarks, fake UI, perfect model face, business suit, medical coat, cartoon style, illustration, distorted face, distorted hands.

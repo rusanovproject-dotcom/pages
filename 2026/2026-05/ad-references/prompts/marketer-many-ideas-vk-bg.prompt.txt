@@ -1,0 +1,15 @@
+Create a square 1:1 VK Ads feed background image, photorealistic premium editorial style.
+
+Audience: marketer, consultant, SMM specialist, performance/growth specialist working with multiple client tasks.
+
+Theme: a marketer has many ideas and campaigns, but not enough hands to execute everything.
+
+Scene: a real Russian marketer, 28-40 years old, credible, focused, slightly overloaded but composed, sitting at a modern desk in the evening. Laptop, notebook, sticky notes, campaign sketches, analytics screens as abstract blurred shapes, coffee cup, warm practical light.
+
+Visual metaphor: many blank idea cards, campaign blocks, ad creative rectangles, and abstract analytics shapes hover around the desk like a workload. No readable text, no letters, no numbers, no logos. It should feel like too many tasks, but still premium and organized enough for an ad.
+
+Composition: square crop. Leave a calm slightly darker central area for a large Russian headline to be added later. Do not generate any text.
+
+Mood: sharp, practical, modern, premium, energetic but not chaotic garbage.
+
+Avoid: readable text, letters, numbers, logos, VK logo, watermarks, fake UI, cyberpunk, cartoon style, illustration, perfect model face, distorted face, distorted hands.

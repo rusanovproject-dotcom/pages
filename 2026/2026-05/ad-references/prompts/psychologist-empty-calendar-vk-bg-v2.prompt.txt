@@ -1,0 +1,15 @@
+Create a square 1:1 premium VK Ads feed background image, photorealistic editorial advertising style.
+
+Core idea: a strong psychologist has real expertise and gives deep consultations, but her next-week booking calendar is almost empty because clients do not notice her online.
+
+Scene: a Russian female psychologist / coach, 35-45 years old, intelligent, warm, credible, slightly tired after a real working day. She is in a cozy private consultation room, not a corporate office. The room should feel human and premium: a comfortable chair, a small side table, books, warm lamp light, a soft blanket or cushion, tasteful dark wood, subtle notes from client work. No clinic, no business boardroom, no LinkedIn headshot mood.
+
+Storytelling: place an open laptop or tablet closer to the foreground, angled toward the viewer. The screen clearly shows a weekly booking calendar layout with many empty white/blue slots and only one or two muted blocks, but no readable text, no numbers, no fake letters. The empty calendar must be one of the main visual clues. The psychologist sits behind or beside it, touching her temple or holding a pen, looking at the calendar with restrained sadness and concentration. She should look like a capable expert, not helpless.
+
+Composition: square crop for VK feed. Put the laptop/tablet with the empty calendar in the lower-right or center-right foreground, large enough to read as a calendar even in a feed thumbnail. Put the woman in the midground, slightly right of center. Leave a clean dark negative space on the left third for a headline to be added later. Do not put any text in the image. Keep 8-10% safe margins.
+
+Mood: premium, quiet, emotionally precise, intimate, realistic. The viewer should instantly feel: "she is a serious expert, but there are almost no new bookings."
+
+Lighting and color: cinematic evening light, warm lamp highlights on wood and skin, deep graphite shadows, muted blue-gray ambient tones from the screen, very subtle amber accents. Premium editorial photography, 50mm lens, shallow depth of field, realistic skin texture, natural posture.
+
+Avoid: text, logos, watermarks, readable UI, VK logo, social media logos, fake letters, visible numbers, smiling stock photo, corporate LinkedIn portrait, business suit, medical coat, mystical/esoteric symbols, exaggerated crying, messy desk, cartoon style, illustration, distorted hands, distorted face.

@@ -1,0 +1,15 @@
+Create a square 1:1 VK Ads feed background image, photorealistic warm premium editorial style.
+
+Audience: independent expert, consultant, mentor, coach, professional with strong expertise.
+
+Theme: an expert has knowledge and experience, but needs a simple system to turn it into clear content, offers, client applications, and packaging.
+
+Scene: a real Russian expert, 35-45 years old, credible, intelligent, human and realistic, sitting at a desk in a warm private office. The person is not glamorous, not a model: natural face, realistic skin, calm focused expression. On the desk: notebook with ideas, laptop, folders, cup of tea, books, warm lamp.
+
+Visual metaphor: scattered notes and expertise materials gently become a few clean blank cards and simple structured blocks near the laptop, suggesting content, offer, applications, and packaging. No readable text, no letters, no numbers, no logos.
+
+Composition: square crop. Leave a calm slightly darker central area for a large Russian headline to be added later. Do not generate any text.
+
+Mood: premium, practical, clear, human, not corporate, not futuristic.
+
+Avoid: readable text, letters, numbers, logos, VK logo, watermarks, fake UI, perfect model face, business suit, medical coat, cartoon style, illustration, distorted face, distorted hands.

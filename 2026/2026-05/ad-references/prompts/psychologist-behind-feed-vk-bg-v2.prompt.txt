@@ -1,0 +1,17 @@
+Create a square 1:1 VK Ads feed background image, photorealistic premium documentary advertising style.
+
+Core visual metaphor: a strong psychologist is valuable and professional, but noisy social media content stands between her and potential clients. She is not weak; she is being visually drowned out by louder content.
+
+Scene and composition: the viewer looks through a soft translucent layer of abstract social feed noise, like reflections on glass. Use blurred rectangles, soft notification shapes, story-like vertical panels, vague avatar circles, and light streaks. These should feel like social media without readable UI, without letters, without numbers, without logos. The foreground layer should partially obscure the frame but remain elegant and abstract.
+
+Behind the translucent layer, show a real Russian female psychologist / coach, 38-45 years old, credible, calm, composed, warm but strong. She sits in a tasteful private consultation room after work. She should look human and realistic: natural skin texture, subtle asymmetry, small tiredness around the eyes, no plastic beauty, no influencer look. Her posture is upright and grounded, her gaze is calm and direct, as if she knows her value.
+
+Environment: warm private office, two armchairs, books, small table, lamp, dark wood, muted textiles. Make it feel like a real consultation space, not a corporate office and not a home sofa. Premium but lived-in.
+
+Composition for centered headline overlay: leave the central area slightly darker and visually calm enough for a large headline to be added later. Keep the psychologist slightly right of center, visible but not dominating the exact center. Avoid bright high-contrast details in the center. No generated text.
+
+Mood: premium, emotionally intelligent, restrained, cinematic, realistic. The image should communicate: "the expert is strong, but the feed hides her." Not sadness, not pity.
+
+Lighting and color: deep graphite shadows, warm amber practical lamp light, muted blue-gray reflections from the abstract feed layer, subtle cyan accents. 50mm lens, shallow depth of field, documentary realism, high detail, natural posture.
+
+Avoid: any text, readable UI, letters, numbers, logos, VK logo, watermarks, fake app interface, cartoon style, illustration, glossy corporate portrait, perfect model face, business suit, medical coat, crying, helpless body language, messy room, distorted face, distorted hands.

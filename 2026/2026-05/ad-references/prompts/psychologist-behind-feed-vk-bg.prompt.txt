@@ -1,0 +1,19 @@
+Create a square 1:1 VK Ads feed background image, photorealistic documentary editorial style.
+
+Core visual metaphor: a strong psychologist is real and valuable, but social media noise stands between her and potential clients. She is visible, yet blocked by the feed.
+
+Scene and composition: the viewer looks through a semi-transparent layer of floating social media feed cards, notifications, blurred ad blocks, and vertical story fragments in the foreground. These foreground elements should feel like reflections on glass or a transparent screen, out of focus and partially covering the frame. Behind this layer, in the midground, sits a real Russian female psychologist / coach, 38-45 years old, in a warm private consultation room.
+
+The psychologist: not a model, not perfect, not glamorous. Natural face, subtle asymmetry, realistic skin texture, small signs of tiredness around the eyes, calm intelligent gaze, quiet strength. She wears simple tasteful clothes, not a business suit and not a medical coat. She should look like a real specialist after a working day, credible and human.
+
+Storytelling: she is not crying or helpless. She is composed, serious, and slightly distant, as if clients cannot reach her through the noisy online layer. The foreground feed cards should obscure part of her body or face softly, but not completely hide her. The viewer should instantly feel: the expert exists, but the feed covers her.
+
+Environment: cozy psychologist's office, books, warm lamp, two armchairs, small table, muted dark wood, soft shadows. No calendar, no laptop focus, no corporate office, no clinic.
+
+Composition for ad text: leave a clean darker negative space on the left third or upper-left corner for a headline to be added later. Do not generate any text. No logos. No readable UI.
+
+Mood and style: premium but documentary, cinematic but real, like a high-end magazine photo essay, not stock photography. Emotional, smart, restrained. Slight tension from the glass/feed layer.
+
+Lighting and color: deep graphite shadows, warm amber lamp light, muted blue-gray reflections from the foreground feed layer, subtle cyan highlights. 50mm lens, shallow depth of field, realistic skin, natural posture, high detail.
+
+Avoid: readable text, letters, numbers, logos, VK logo, watermarks, fake UI text, cartoon style, illustration, perfect beauty model, glossy corporate portrait, business suit, exaggerated sadness, crying, medical symbols, mystical symbols, distorted face, distorted hands.

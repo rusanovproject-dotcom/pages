@@ -1,0 +1,18 @@
+Create a square 1:1 premium VK Ads feed image, photorealistic editorial advertising style.
+
+Scene: a strong female psychologist / coach, 35-45 years old, intelligent, calm, confident, premium professional presence. She is visually present but almost invisible in the social media noise: placed slightly left of center, partially in soft shadow, with only part of her face and silhouette gently illuminated by elegant directional light. Her expression is composed and serious, not smiling like stock photography.
+
+Background: a louder, more chaotic competitor/social media environment behind her and to the right: blurred vertical phone screens, abstract social feed cards, notification shapes, bright ad-like blocks, shallow depth of field, cinematic bokeh. The background should suggest crowded social networks and competing experts, but remain out of focus and non-readable.
+
+Mood: premium, restrained, intelligent, slightly dramatic, high-end business psychology / executive coaching aesthetic. Not mystical, not medical, not generic office stock, not influencer lifestyle.
+
+Composition: square crop, strong negative space for a Russian headline. Keep a clean dark text area in the upper-left or lower-left third of the image. The headline must not cover the face. Leave 8-10% safe margins from all edges.
+
+Typography: add one large clean Russian headline exactly as:
+{HEADLINE}
+
+The headline must be in crisp Cyrillic, modern premium sans-serif, white or warm off-white, medium/semibold weight, 2-4 short lines, perfectly spelled, no extra words, no fake letters, no random symbols, no logo, no CTA, no small disclaimer text.
+
+Lighting and color: deep graphite, warm black, muted blue-gray shadows, subtle amber or soft cyan highlights from blurred screens. Cinematic contrast, realistic skin texture, 50mm or 85mm lens look, shallow depth of field, premium editorial photography, ultra realistic.
+
+Avoid: stock photo look, smiling businesswoman with laptop, excessive neon, purple gradients, beige coaching cliches, cartoon style, illustrations, visible readable UI text, distorted hands, distorted face, extra people in focus, messy typography.

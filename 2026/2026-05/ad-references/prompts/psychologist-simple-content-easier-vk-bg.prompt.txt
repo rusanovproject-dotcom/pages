@@ -1,0 +1,13 @@
+Create a square 1:1 VK Ads feed background image, photorealistic warm editorial style.
+
+Theme: a psychologist wants to make content creation easier and less exhausting.
+
+Scene: a real Russian female psychologist, 35-45, credible, kind, and calm, sitting in a cozy office. She has a notebook of real practice insights, a laptop, books, lamp light, and a warm cup of tea. She looks relieved and focused, not overwhelmed.
+
+Visual metaphor: instead of chaos, show a small neat stack of blank content cards and a simple weekly content rhythm represented by soft abstract blocks. No readable text, no letters, no numbers, no logos.
+
+Composition: square crop, room for a large centered Russian headline. Keep the central area calm and slightly dark. Do not generate any text.
+
+Mood: warm, clear, premium, human, easy, practical.
+
+Avoid: readable text, letters, numbers, logos, VK logo, watermarks, fake UI, perfect model face, business suit, medical coat, cartoon style, illustration, distorted face, distorted hands.

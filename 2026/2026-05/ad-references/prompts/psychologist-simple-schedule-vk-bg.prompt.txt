@@ -1,0 +1,13 @@
+Create a square 1:1 VK Ads feed background image, photorealistic warm editorial style.
+
+Theme: a psychologist wants to fill her schedule with the right clients.
+
+Scene: a real Russian female psychologist, 35-45, credible and calm, in a cozy consultation office. There are two armchairs, a warm lamp, books, a notebook, a laptop or tablet on the table.
+
+Visual story: the laptop/tablet shows an abstract weekly schedule with several calm colored blocks filling in, but no readable text, no numbers, no letters. The psychologist looks focused and hopeful, not desperate. It should feel like a professional practice becoming more organized.
+
+Composition: square crop, room for a large centered Russian headline. Keep the central area calm and slightly dark. Do not generate any text.
+
+Mood: warm, practical, premium, human, emotionally clear.
+
+Avoid: readable text, letters, numbers, logos, VK logo, watermarks, fake UI, perfect model face, business suit, medical coat, cartoon style, illustration, distorted face, distorted hands.

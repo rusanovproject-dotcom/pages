@@ -1,0 +1,13 @@
+Create a square 1:1 VK Ads feed background image, photorealistic warm editorial style.
+
+Theme: a psychologist has consultations, but the practice is not growing.
+
+Scene: a real Russian female psychologist, 35-45, human and realistic, in a cozy private office after a session. Empty client chair, notebook with session notes, cup of tea, warm lamp, books. She sits thoughtfully, calm and professional, not sad.
+
+Visual metaphor: on the table there are two simple abstract elements: a few client session notes and a small muted growth chart silhouette or staircase shape in soft light, suggesting growth is stuck. No readable text, no numbers, no letters, no logos.
+
+Composition: square crop, room for a large centered Russian headline. Keep the central area calm and slightly dark. Do not generate any text.
+
+Mood: thoughtful, premium, human, quiet tension, not dramatic.
+
+Avoid: readable text, letters, numbers, logos, VK logo, watermarks, fake UI, perfect model face, business suit, medical coat, cartoon style, illustration, distorted face, distorted hands.

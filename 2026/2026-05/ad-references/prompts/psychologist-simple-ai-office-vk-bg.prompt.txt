@@ -1,0 +1,13 @@
+Create a square 1:1 VK Ads feed background image, photorealistic warm editorial style.
+
+Theme: an AI office for a psychologist helps organize content, applications, packaging, and routine.
+
+Scene: a real Russian female psychologist, 35-45, credible and calm, sits in a cozy consultation office with a laptop, notebook, books, warm lamp, and two armchairs.
+
+Visual metaphor: near the laptop, show a subtle clean system of four abstract blank cards connected by thin soft light lines: content, leads, packaging, schedule. They must be visual cards only: no readable text, no letters, no numbers, no logos. It should feel like a quiet digital assistant organizing her expert practice, not like a robot or sci-fi interface.
+
+Composition: square crop, room for a large centered Russian headline. Keep the central area calm and slightly dark. Do not generate any text.
+
+Mood: premium, practical, calm, intelligent, human, not futuristic.
+
+Avoid: robot, cyberpunk, readable text, letters, numbers, logos, VK logo, watermarks, fake UI, perfect model face, business suit, medical coat, cartoon style, illustration, distorted face, distorted hands.
