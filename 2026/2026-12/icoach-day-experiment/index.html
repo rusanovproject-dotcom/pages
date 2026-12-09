@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>День как эксперимент · iCoach</title>
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #f3f4ee; --card: #fffef9; --ink: #202821; --muted: #535e55;
+    --line: #d7ddd3; --green: #235043; --green-soft: #e8f1e7;
+    --focus: #8d592b; --focus-soft: #f2e6d7;
+    font: 16px/1.5 system-ui, sans-serif; color: var(--ink); background: var(--paper);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 1050px; margin: auto; padding: 26px 28px 52px; }
+  h1, h2, p { margin: 0; }
+  h1 { font: 500 clamp(2.55rem, 6vw, 4.25rem)/.99 Georgia, serif; letter-spacing: -.055em; }
+  h2 { font: 500 1.55rem/1.14 Georgia, serif; letter-spacing: -.025em; }
+  button, select {
+    font: inherit; min-height: 44px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--card); color: var(--ink); padding: .46rem .72rem;
+  }
+  button { cursor: pointer; font-weight: 600; }
+  button:hover:not(:disabled), button[aria-pressed="true"] { background: var(--green-soft); border-color: var(--green); }
+  button:disabled { cursor: default; opacity: .55; }
+  :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+  .spread, .actions { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+  .spread { justify-content: space-between; }
+  .mast { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+  .brand { color: var(--green); font-size: 1.12rem; }
+  .fine, .kicker { color: var(--muted); font-size: .84rem; }
+  .kicker { text-transform: uppercase; letter-spacing: .10em; font-weight: 650; }
+  .hero { display: grid; gap: .65rem; padding: 25px 0 18px; }
+  .scenes { padding-bottom: 14px; }
+  .scenario-note { margin-top: .4rem; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .card { min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .card > * + * { margin-top: .64rem; }
+  .wide { grid-column: 1 / -1; }
+  .experiment { background: var(--green-soft); }
+  .experiment select { max-width: 100%; }
+  .primary { background: var(--green); color: white; border-color: var(--green); }
+  .primary:hover:not(:disabled) { background: #183b31; color: white; }
+  .number { display: block; font-size: 2.25rem; line-height: 1.1; font-weight: 650; font-variant-numeric: tabular-nums; letter-spacing: -.05em; }
+  .number small { font-size: .48em; font-weight: 500; letter-spacing: 0; }
+  .meter { height: 8px; background: var(--green-soft); border-radius: 1rem; overflow: hidden; }
+  .meter i { display: block; height: 100%; background: var(--green); }
+  .rows { margin-bottom: 0; padding: 0; list-style: none; }
+  .rows li { display: flex; align-items: center; justify-content: space-between; gap: 6px; border-top: 1px solid var(--line); }
+  .rows label { min-width: 0; display: flex; align-items: center; gap: 7px; cursor: pointer; min-height: 44px; }
+  .rows input { width: 17px; height: 17px; margin: 0; flex: none; accent-color: var(--green); }
+  .tag { color: var(--green); font-size: .77rem; font-weight: 650; white-space: nowrap; }
+  .blocks { display: flex; gap: 4px; flex-wrap: wrap; }
+  .blocks span { height: 16px; border-radius: 4px; background: repeating-linear-gradient(135deg, #dbbfa5 0 3px, #f2e6d7 3px 6px); overflow: hidden; }
+  .blocks i { background: var(--focus); display: block; height: 100%; }
+  blockquote { border-left: 3px solid var(--green); padding-left: .7rem; margin-left: 0; margin-right: 0; }
+  .week-row { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; }
+  .week-day { display: grid; justify-items: center; gap: .28rem; padding: .34rem .08rem; min-width: 0; font-size: .77rem; }
+  .week-day span { white-space: nowrap; }
+  .week-day i { overflow: hidden; height: 5px; width: 80%; border-radius: 10px; background: var(--green-soft); }
+  .week-day i.focus-bar { background: var(--focus-soft); }
+  .week-day b { display: block; height: 100%; background: var(--green); }
+  .week-day .focus-bar b { background: var(--focus); }
+  .legend { display: flex; gap: 12px; flex-wrap: wrap; }
+  .legend span::before { content: ""; display: inline-block; width: 9px; height: 9px; background: var(--green); border-radius: 2px; margin-right: 5px; }
+  .legend span + span::before { background: var(--focus); }
+  [hidden] { display: none !important; }
+  @media (max-width: 700px) { main { padding: 15px 12px 30px; } .grid { grid-template-columns: 1fr; } .card { padding: 13px; } .week-row { gap: 3px; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="mast spread"><strong class="brand">iCoach</strong><span class="fine">Интерактивный прототип · демоданные</span></header>
+  <div class="hero">
+    <p class="kicker">Среда, 9 декабря</p>
+    <h1>День как эксперимент</h1>
+    <p class="fine">Проверь одну рабочую привычку и посмотри, что коуч предложит обсудить вечером.</p>
+  </div>
+  <nav class="scenes" aria-label="Примеры дня">
+    <div class="actions">
+      <button data-scene="day" aria-pressed="true">Обычный день</button>
+      <button data-scene="drift" aria-pressed="false">Влетела срочная задача</button>
+      <button data-scene="gap" aria-pressed="false">День без плана</button>
+      <button data-scene="start" aria-pressed="false">Начать с утра</button>
+    </div>
+    <p id="scenario-note" class="fine scenario-note"></p>
+  </nav>
+  <div class="grid">
+    <section class="card experiment wide">
+      <div class="spread"><h2>Проба дня</h2><span id="trial-state" class="tag"></span></div>
+      <p id="active-trial"></p>
+      <label id="trial-picker"><span class="fine">Что проверяем</span><br>
+        <select id="trial"><option value="first">Начать с ключевой задачи</option><option value="two">Защитить два фокус-блока</option></select>
+      </label>
+      <p id="criterion" class="fine"></p>
+    </section>
+    <section class="card">
+      <div class="spread"><h2>Первый план</h2><button id="accept">Принять план</button></div>
+      <strong id="plan-value" class="number" aria-live="polite"></strong>
+      <div id="plan-meter" class="meter" role="progressbar" aria-label="Выполнение первого плана" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+      <p id="plan-detail" class="fine"></p>
+      <ul id="tasks" class="rows"></ul>
+      <div class="actions"><button id="urgent">Добавить срочное</button><button id="move">Перенести демо</button></div>
+    </section>
+    <section class="card">
+      <h2>Фокус</h2>
+      <div class="spread" aria-live="polite">
+        <div><strong id="focus-value" class="number"></strong><p class="fine">Время по таймеру</p></div>
+        <div><strong id="concentration" class="number"></strong><p class="fine">Концентрация в блоках</p></div>
+      </div>
+      <div id="blocks" class="blocks" role="img"></div>
+      <p id="focus-detail" class="fine"></p>
+      <div class="actions"><button id="focus-key">Ключевая · 25 мин</button><button id="focus-other">Другое дело · 20 мин</button></div>
+      <p class="fine">Кнопки добавляют условные завершённые блоки. Штриховка показывает минуты без наблюдений.</p>
+    </section>
+    <section class="card wide">
+      <div class="spread"><h2>Разбор с коучем</h2><button class="primary" id="review" aria-controls="coach" aria-expanded="false">Открыть вечерний разбор</button></div>
+      <blockquote id="coach" hidden></blockquote>
+      <div id="feedback" class="actions" hidden>
+        <button data-verdict="repeat">Повторить пробу</button>
+        <button data-verdict="change">Изменить подход</button>
+        <button data-verdict="unknown">Пока неясно</button>
+      </div>
+      <p id="review-status" class="fine" role="status">Посмотри на результат и выбери, что проверить завтра.</p>
+    </section>
+    <section class="card wide">
+      <h2>Неделя в разрезе дней</h2>
+      <p class="legend fine"><span>Первый план, %</span><span>Фокус, мин</span></p>
+      <div id="week" class="week-row" aria-label="Дни недели"></div>
+      <p id="week-detail" class="fine" aria-live="polite"></p>
+    </section>
+  </div>
+</main>
+<script>
+"use strict";
+
+const tasks = [
+  { id: "key", title: "Собрать первый экран", key: true },
+  { id: "mail", title: "Ответить по макетам" },
+  { id: "demo", title: "Записать короткое демо" },
+];
+const urgentTask = { id: "urgent", title: "Починить форму записи" };
+const trials = {
+  first: {
+    name: "Начать с ключевой задачи",
+    criterion: "Первый фокус-блок дня — 25 минут на ключевую.",
+    passed: blocks => Boolean(blocks[0]?.key && blocks[0].minutes >= 25),
+  },
+  two: {
+    name: "Защитить два фокус-блока",
+    criterion: "Два блока по 25 минут на ключевую задачу.",
+    passed: blocks => blocks.filter(block => block.key && block.minutes >= 25).length >= 2,
+  },
+};
+const focusBlocks = {
+  key: { key: true, minutes: 25, assessed: 25, onTask: 22 },
+  other: { key: false, minutes: 20, assessed: 15, onTask: 11 },
+  lowCoverage: { key: true, minutes: 25, assessed: 5, onTask: 4 },
+};
+const notes = {
+  day: "План принят. Закрой оставшуюся задачу или открой разбор.",
+  drift: "Два дела закрыты по плану, одно сверх него, ещё одно перенесено. Посмотри, как это отразилось на счёте.",
+  gap: "Работа была, но план не приняли, а наблюдений за фокусом мало.",
+  start: "Выбери пробу, прими план и реши, какой фокус-блок будет первым.",
+};
+
+function initial(scene) {
+  return {
+    accepted: ["day", "drift"].includes(scene) ? tasks.map(task => task.id) : null,
+    rows: [...tasks, ...(scene === "drift" ? [urgentTask] : [])],
+    done: { day: ["key", "mail"], drift: ["key", "mail", "urgent"], gap: ["mail"], start: [] }[scene],
+    moved: scene === "drift",
+    trial: "first",
+    blocks: { day: [focusBlocks.key, focusBlocks.other], drift: [focusBlocks.other, focusBlocks.key],
+              gap: [focusBlocks.lowCoverage], start: [] }[scene],
+    review: false,
+    verdict: null,
+  };
+}
+
+function measure(state) {
+  const plan = state.accepted;
+  const completed = plan?.filter(id => state.done.includes(id)).length ?? null;
+  const extra = plan ? state.done.filter(id => !plan.includes(id)).length : null;
+  const total = state.blocks.reduce((sum, block) => sum + block.minutes, 0);
+  const assessed = state.blocks.reduce((sum, block) => sum + block.assessed, 0);
+  const onTask = state.blocks.reduce((sum, block) => sum + block.onTask, 0);
+  return {
+    total, assessed, completed, extra,
+    percent: plan?.length ? Math.round(100 * completed / plan.length) : null,
+    concentration: total && 2 * assessed >= total
+      ? Math.round(100 * (onTask + (total - assessed) / 2) / total) : null,
+    trialResult: state.blocks.length ? trials[state.trial].passed(state.blocks) : null,
+  };
+}
+
+function recap(state, result) {
+  const plan = state.accepted
+    ? `Из первого плана закрыто ${result.completed} из ${state.accepted.length}. Сверх плана — ${result.extra}.`
+    : `План не принят. Закрыто задач за день — ${state.done.length}.`;
+  const focus = result.total ? `По таймеру набралось ${result.total} мин.` : "За день пока нет записанных блоков.";
+  const trial = result.trialResult === null ? "По пробе пока нет данных."
+    : result.trialResult ? "Критерий пробы выполнен." : "Критерий пробы не выполнен.";
+  return `${plan} ${focus} ${trial} Что из этого имеет смысл попробовать завтра?`;
+}
+</script>
+<script>
+const $ = id => document.getElementById(id);
+const weekdays = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
+const feedbackLabels = {
+  repeat: "Итог демо · повторить пробу.",
+  change: "Итог демо · изменить подход.",
+  unknown: "Итог демо · нужно больше наблюдений.",
+};
+let scene = "day";
+let state = initial(scene);
+let selected = 2;
+
+function renderWeek(result) {
+  const days = [
+    { percent: 67, plan: "2 из 3", focus: 35, outcome: "Пробу решили повторить." },
+    { percent: 50, plan: "2 из 4", focus: 55, outcome: "Выбрали другой подход." },
+    { percent: result.percent, plan: state.accepted ? `${result.completed} из ${state.accepted.length}` : "план не принят",
+      focus: result.total, outcome: feedbackLabels[state.verdict] ?? "" },
+  ];
+  const maxFocus = Math.max(55, result.total);
+  $("week").innerHTML = weekdays.map((label, index) => {
+    const day = days[index];
+    const aria = day ? `${label}. Первый план — ${day.plan}. Фокус — ${day.focus} мин.` : `${label}. День впереди.`;
+    return `<button class="week-day" data-day="${index}" aria-pressed="${selected === index}" aria-label="${aria}">
+      <strong>${label}</strong>
+      <i aria-hidden="true"><b style="width:${day?.percent ?? 0}%"></b></i>
+      <span>${day?.percent == null ? "—" : day.percent + "%"}</span>
+      <i class="focus-bar" aria-hidden="true"><b style="width:${100 * (day?.focus ?? 0) / maxFocus}%"></b></i>
+      <span>${day ? day.focus : "—"}</span>
+    </button>`;
+  }).join("");
+  const day = days[selected];
+  $("week-detail").textContent = day
+    ? `${weekdays[selected]} · Первый план — ${day.plan} · Фокус — ${day.focus} мин. ${day.outcome}`.trim()
+    : `${weekdays[selected]} · День впереди`;
+}
+
+function render(focusId) {
+  const result = measure(state);
+  document.querySelectorAll("[data-scene]").forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.scene === scene));
+  });
+  $("scenario-note").textContent = notes[scene];
+  const trialLocked = Boolean(state.accepted || state.blocks.length || state.review);
+  $("trial-picker").hidden = trialLocked;
+  $("active-trial").hidden = !trialLocked;
+  $("active-trial").textContent = trials[state.trial].name;
+  $("trial").value = state.trial;
+  $("criterion").textContent = trials[state.trial].criterion;
+  $("trial-state").textContent = !state.review ? "На сегодня" : result.trialResult === null
+    ? "Мало данных" : result.trialResult ? "Критерий выполнен" : "Критерий не выполнен";
+
+  $("accept").hidden = Boolean(state.accepted);
+  $("move").disabled = !state.accepted || state.moved || state.done.includes("demo");
+  $("urgent").disabled = state.rows.some(task => task.id === "urgent");
+  $("plan-value").innerHTML = state.accepted
+    ? `${result.completed} / ${state.accepted.length} <small>· ${result.percent}%</small>` : "—";
+  $("plan-meter").hidden = result.percent == null;
+  if (result.percent != null) $("plan-meter").setAttribute("aria-valuenow", result.percent);
+  $("plan-meter").firstElementChild.style.width = `${result.percent ?? 0}%`;
+  $("plan-detail").textContent = state.accepted
+    ? `Ключевые ${Number(state.done.includes("key"))} из 1 · Сверх плана закрыто ${result.extra}`
+    : `План не принят · Закрыто за день ${state.done.length}`;
+  $("tasks").innerHTML = state.rows.map(task => {
+    const moved = task.id === "demo" && state.moved;
+    const extra = task.id === "urgent" && state.accepted && !state.accepted.includes(task.id);
+    const tag = moved ? "Перенесена" : task.key ? "Ключевая" : extra ? "Сверх плана" : "";
+    return `<li><label><input type="checkbox" id="task-${task.id}" value="${task.id}"
+      ${state.done.includes(task.id) ? "checked" : ""} ${moved ? "disabled" : ""}>${task.title}</label><span class="tag">${tag}</span></li>`;
+  }).join("");
+
+  $("focus-value").innerHTML = `${result.total} <small>мин</small>`;
+  $("concentration").textContent = result.concentration == null ? "—" : `${result.concentration}%`;
+  $("blocks").hidden = !state.blocks.length;
+  $("blocks").setAttribute("aria-label", state.blocks.map(block =>
+    `${block.key ? "Ключевая" : "Другое дело"}, ${block.assessed} из ${block.minutes} минут с наблюдениями`).join(". "));
+  $("blocks").innerHTML = state.blocks.map(block =>
+    `<span style="width:${block.minutes * 2.5}px"><i style="width:${100 * block.assessed / block.minutes}%"></i></span>`).join("");
+  $("focus-detail").textContent = !result.total ? "Фокус-блоков пока нет."
+    : `Наблюдения за ${result.assessed} из ${result.total} мин.${result.concentration == null ? " Процент появится при покрытии от 50%." : ""}`;
+
+  $("review").setAttribute("aria-expanded", String(state.review));
+  $("review").textContent = state.review ? "Свернуть разбор" : "Открыть вечерний разбор";
+  $("coach").hidden = !state.review;
+  $("feedback").hidden = !state.review;
+  $("coach").textContent = state.review ? recap(state, result) : "";
+  document.querySelectorAll("[data-verdict]").forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.verdict === state.verdict));
+  });
+  $("review-status").textContent = feedbackLabels[state.verdict]
+    ?? (state.review ? "Выбери следующий шаг." : "Посмотри на результат и выбери, что проверить завтра.");
+  renderWeek(result);
+  if (focusId) $(focusId)?.focus();
+}
+
+function update(action, value, focusId) {
+  if (action === "toggle") {
+    state.done = value.checked ? [...state.done, value.value] : state.done.filter(id => id !== value.value);
+  }
+  if (action === "accept") state.accepted = state.rows.map(task => task.id);
+  if (action === "urgent") state.rows = [...state.rows, urgentTask];
+  if (action === "move") state.moved = true;
+  if (action === "block") state.blocks = [...state.blocks, focusBlocks[value]];
+  if (action === "trial") state.trial = value;
+  if (action === "review") state.review = !state.review;
+  if (action !== "review") state.verdict = null;
+  render(focusId);
+}
+
+document.querySelectorAll("[data-scene]").forEach(button => button.addEventListener("click", () => {
+  scene = button.dataset.scene;
+  state = initial(scene);
+  selected = 2;
+  render();
+}));
+$("accept").addEventListener("click", () => update("accept", null, "task-key"));
+$("urgent").addEventListener("click", () => update("urgent", null, "task-urgent"));
+$("move").addEventListener("click", () => update("move", null, "task-key"));
+$("focus-key").addEventListener("click", () => update("block", "key"));
+$("focus-other").addEventListener("click", () => update("block", "other"));
+$("trial").addEventListener("change", event => update("trial", event.target.value));
+$("tasks").addEventListener("change", event => update("toggle", event.target, event.target.id));
+$("review").addEventListener("click", () => update("review"));
+$("feedback").addEventListener("click", event => {
+  if (!event.target.dataset.verdict) return;
+  state.verdict = event.target.dataset.verdict;
+  render();
+});
+$("week").addEventListener("click", event => {
+  const button = event.target.closest("[data-day]");
+  if (!button) return;
+  selected = Number(button.dataset.day);
+  renderWeek(measure(state));
+  $("week").querySelector(`[data-day="${selected}"]`).focus();
+});
+render();
+</script>
+</body>
+</html>
