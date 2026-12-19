@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>А клиенту ты позвонил? — iCoach · Никита Русанов</title>
+<title>ИИ против прокрастинации — iCoach · Никита Русанов</title>
 <meta name="description" content="Два промпта против интеллектуальной прокрастинации. Попробуйте одну из механик iCoach в Codex, Claude Code, ChatGPT или DeepSeek.">
-<meta property="og:title" content="А клиенту ты позвонил?">
+<meta property="og:title" content="ИИ против прокрастинации">
 <meta property="og:description" content="Научите ИИ замечать, когда вы очень продуктивно откладываете главное. Два промпта от Никиты Русанова.">
-<meta property="og:image" content="https://rusanovproject-dotcom.github.io/pages/2026/2026-12/icoach-focus/cover.jpg">
+<meta property="og:image" content="https://rusanovproject-dotcom.github.io/pages/2026/2026-12/icoach-focus/cover.jpg?v=2">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#060b0e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' stroke='%2344dee4' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2344dee4'/%3E%3C/svg%3E">
@@ -45,7 +45,7 @@ header a svg{width:16px;color:var(--cyan)}
 .kicker:before{content:"";width:24px;height:2px;background:currentColor}
 h1,h2,p{margin:0}
 h1,h2{font:650 clamp(64px,7.2vw,99px)/1.04 oswald,sans-serif;letter-spacing:-.04em;text-transform:uppercase}
-h1{margin:20px 0 26px}
+h1{margin:20px 0 26px;font-size:clamp(48px,5.55vw,78px);line-height:1.09}
 h1 span{color:var(--cyan);display:block}
 .hero p{max-width:540px;font-size:clamp(17px,1.42vw,20px);line-height:1.55;color:#cbd5d9;text-wrap:pretty}
 .box{border:1px solid #33484e;border-radius:18px;background:#0e171c;overflow:hidden}
@@ -73,15 +73,27 @@ h3{font-size:23px;line-height:1.25;letter-spacing:-.7px;margin:0 0 12px;font-wei
 textarea{width:100%;resize:vertical;display:block;background:#050a0d;color:#d2e4e7;border-radius:8px;border:1px solid #37545c;padding:18px;font:15px/1.6 ui-monospace,monospace;min-height:260px}
 .preview p,.status{color:var(--cyan);margin:8px 0}
 .status:empty{display:none}
-.example{padding:78px 0 74px;display:grid;grid-template-columns: .87fr 1.13fr;gap:70px}
-h2{font-size:clamp(38px,4vw,56px);margin:17px 0 20px}
-.example p{max-width:425px}
-.choices{display:flex;gap:9px;margin-top:24px;flex-wrap:wrap}
+h2{font-size:clamp(29px,3.72vw,54px);margin:18px 0 27px;line-height:1.1}
+h2 span,.note a,.story a{color:var(--cyan)}
+.note a:hover,.story a:hover{text-decoration:underline;text-underline-offset:4px}
+.example{padding:clamp(52px,6.6vw,98px) 0;display:grid;grid-template-columns:1fr 1.02fr;gap:6%;align-items:center}
+.story p+p{margin-top:16px}
+.story strong{color:#f3fafb;font-weight:750}
+.story a{width:fit-content;font-weight:750;margin-top:26px}
+.story a svg{width:17px}
+.day{padding:36px 34px 34px 56px;border:1px solid #294147;border-radius:18px;background:radial-gradient(ellipse at 0 0,#12313670,transparent 74%),#0c1519}
+.event{position:relative}
+.event:before{content:"";position:absolute;left:-23px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px #153a40}
+.event+.event:before{background:var(--orange);box-shadow:0 0 0 4px #422c20}
+.event:first-child{padding-bottom:32px}
+.event:first-child:after{content:"";position:absolute;width:1px;background:#3e565c;top:18px;bottom:-1px;left:-19px}
+.event p{margin:12px 0 16px;color:#f3fafb;font-size:18px}
+.memo{color:#aec9ce;font-size:14px}
+.memo svg{color:var(--cyan);width:17px}
+.choices{display:flex;gap:9px;margin:16px 0;flex-wrap:wrap}
 .choices button{border:1px solid #38515a;font-size:14px;padding:9px 15px;border-radius:25px;font-weight:700}
 .choices button:hover,.choices button[aria-pressed=true]{color:var(--cyan);background:#0e282c;border-color:#39878d}
-.chat{display:grid;gap:12px;align-content:center}
-.bubble{padding:16px 21px;max-width:86%;background:#1a252c;border-radius:16px 16px 2px 16px;justify-self:end}
-.reply{background:#0c2024;justify-self:start;border-radius:16px 16px 16px 2px;border:1px solid #204146}
+.reply{padding:16px 21px;background:#0e262b;border-radius:16px 16px 16px 2px;border:1px solid #255158;text-wrap:pretty}
 .reply .mono{display:block;margin-bottom:6px;letter-spacing:.06em}
 .faq{border-top:1px solid var(--line)}
 details{border-bottom:1px solid var(--line)}
@@ -95,17 +107,17 @@ details[open] summary:after{content:"−"}
 .faq textarea{min-height:155px;margin-bottom:20px}
 footer{padding:42px 0;color:var(--muted);font-size:14px}
 @media(max-width:1000px){
-.hero{min-height:400px;padding:42px 0}.hero p{max-width:52%}.art{left:46%}.tab{gap:8px;font-size:16px}.panel{padding:25px;column-gap:24px;grid-template-columns:1fr 242px}.copy{font-size:16px}.example{gap:30px}.kicker{font-size:11px;letter-spacing:1px}.preview{padding:0 25px 24px}}
+.hero{min-height:400px;padding:42px 0}.hero p{max-width:52%}.art{left:46%}.tab{gap:8px;font-size:16px}.panel{padding:25px;column-gap:24px;grid-template-columns:1fr 242px}.copy{font-size:16px}.example{gap:24px}.day{padding:25px 20px 24px 42px}.event p{font-size:16px}.choices button{font-size:13px;padding:8px 12px}.story p,.reply{font-size:15px}.kicker{font-size:11px;letter-spacing:1px}.preview{padding:0 25px 24px}}
 @media(max-width:760px){
 .wrap{width:91%}header{height:62px;font-size:12px}.logo{font-size:21px;gap:6px}.logo svg{width:27px;height:27px}.author{display:none}
 .hero{min-height:0;display:block;padding:34px 0 26px}.art{inset:0 -4.8% 0 54%;mask-image:linear-gradient(to right,transparent,#000 43%)}.art img{object-position:29% 33%;mask-image:linear-gradient(transparent,black 12%,black 46%,transparent 70%)}
 .hero p{font-size:16px;max-width:95%;text-shadow:0 1px 6px #000}
-h1{font-size:clamp(37px,9.8vw,68px);margin:18px 0 28px;line-height:1.1;text-shadow:0 1px 12px #0009}
+h1{font-size:clamp(28px,7.7vw,57px);margin:18px 0 28px;line-height:1.1;text-shadow:0 1px 12px #0009}
 .kicker{display:block;font-size:10px;max-width:220px;letter-spacing:1.1px;text-wrap:balance;text-shadow:0 1px 5px #000}.kicker:before{display:none}
 .tab{font-size:clamp(13px,3.6vw,17px);flex-direction:column;padding:14px 2px;gap:7px;letter-spacing:-.4px}.tab svg{display:none}.pill{font-size:9px;padding:2px 6px}.box{border-radius:14px}
-.panel{display:flex;align-items:stretch;flex-direction:column;gap:18px;padding:22px 19px}.note{font-size:13px;padding-top:14px;margin:0}.info p,.example p,.faq p,.bubble{font-size:15px}h3{font-size:20px}.actions{gap:12px}.copy{min-height:52px}.preview{padding:0 16px 18px}textarea{font-size:16px}
-.example{display:block;padding:52px 0 42px}h2{margin:10px 0 14px}.choices{margin:20px 0}.choices button{font-size:13px;padding:8px 12px}.bubble{max-width:94%;padding:13px 16px}summary{font-size:16px}footer{font-size:12px;padding:32px 0}}
-@media(max-width:370px){.hero p{font-size:15px}.panel{padding:19px 14px}.tab{font-size:12px}h1{font-size:35px}.kicker{font-size:9px}}
+.panel{display:flex;align-items:stretch;flex-direction:column;gap:18px;padding:22px 19px}.note{font-size:13px;padding-top:14px;margin:0}.info p,.example p,.faq p,.reply{font-size:15px}h3{font-size:20px}.actions{gap:12px}.copy{min-height:52px}.preview{padding:0 16px 18px}textarea{font-size:16px}
+.example{display:block;padding:52px 0 42px}h2{margin:10px 0 14px}.choices{margin:20px 0}.choices button{font-size:13px;padding:8px 12px}.day{padding:24px 16px 18px 36px;margin-top:30px}.reply{padding:13px 15px}.event:first-child{padding-bottom:26px}.choices{gap:6px;margin:14px 0}.choices button{font-size:clamp(11px,3.3vw,14px);padding:7px 9px}.memo{font-size:13px}h2{font-size:clamp(28px,8.2vw,46px)}summary{font-size:16px}footer{font-size:12px;padding:32px 0}}
+@media(max-width:370px){.hero p{font-size:15px}.panel{padding:19px 14px}.tab{font-size:12px}h1{font-size:7.7vw}.kicker{font-size:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -113,23 +125,23 @@ h1{font-size:clamp(37px,9.8vw,68px);margin:18px 0 28px;line-height:1.1;text-shad
 <div class="wrap" id="top">
 <header>
 <div class="brand"><div class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14"/><circle cx="18" cy="18" r="8"/><path d="M18 1v8M18 27v8M1 18h8M27 18h8"/><circle cx="18" cy="18" r="2" fill="currentColor"/></svg>iCoach</div><div class="author">Никита Русанов</div></div>
-<a href="#example">Как это работает <svg viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+<a href="#agents">Почему ИИ-агенты? <svg viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
 </header>
 <main>
 <section class="hero">
 <div class="art"><img src="hermes.webp" alt="" fetchpriority="high"></div>
-<div><div class="kicker">Промпт против интеллектуальной прокрастинации</div>
-<h1>А клиенту<span>ты позвонил?</span></h1>
-<p>Пока вы с ИИ в третий раз переделываете презентацию, кто-то же должен задать этот вопрос. Я научил этому свой iCoach. Теперь попробуйте и вы.</p></div>
+<div><div class="kicker">Два промпта от iCoach</div>
+<h1>ИИ против <span>прокрастинации</span></h1>
+<p>С ИИ можно за час переделать кучу полезных дел и так и не взяться за главное. Попробуйте одну из механик моего iCoach. Она поможет заметить, когда подготовка превращается в способ отложить дело.</p></div>
 </section>
-<section class="box" aria-label="Выберите своего помощника">
+<section class="box" id="prompts" aria-label="Выберите своего помощника">
 <div class="tabs" role="group" aria-label="Версия промпта">
 <button class="tab" aria-pressed="true" data-mode="prompt"><svg viewBox="0 0 24 24"><path d="M2 7V5a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zM2 10h20"/></svg>Codex / Claude Code<span class="pill">Рекомендую</span></button>
 <button class="tab" aria-pressed="false" data-mode="chat"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-12 8.5L3 22l1.6-5.9A9 9 0 1 1 21 12Z"/><path d="M8 12h.1m3.9 0h.1m3.9 0h.1"/></svg>ChatGPT / DeepSeek<span class="pill">Демо</span></button>
 </div>
 <div class="panel">
 <div class="info" id="prompt-info"><h3>Одна цель на разные чаты</h3>
-<p>Вставьте промпт в Codex или Claude Code на своём компьютере. Это ИИ-агенты. Вы даёте им доступ к папке, и они могут работать с файлами. При первом запросе за день агент спросит о главном деле, запишет его в заметку и сможет вспомнить о нём в другом чате.</p></div>
+<p>Вставьте промпт в Codex или Claude Code на своём компьютере. Расскажите, какое дело откладываете и чем полезным занимаетесь вместо него. Если разрешите агенту сохранить заметку, он сможет свериться с ней в другом чате.</p></div>
 <div class="info" id="chat-info" hidden><h3>Попробуйте в одном чате</h3>
 <p>Вставьте промпт в ChatGPT или DeepSeek. Расскажите, какое дело откладываете, и продолжайте работать в этой же переписке. На первый вопрос можно просто ответить своим комментарием под постом.</p></div>
 <div class="actions">
@@ -137,27 +149,37 @@ h1{font-size:clamp(37px,9.8vw,68px);margin:18px 0 28px;line-height:1.1;text-shad
 <button class="link" id="toggle" aria-expanded="false" aria-controls="preview">Посмотреть текст промпта</button>
 </div>
 <div class="note" id="prompt-note"><b>Важно.</b> Промпт попросит агента изменить личные инструкции. Цель хранится в обычном файле и может попасть в другие чаты этого профиля. Не указывайте имена клиентов и конфиденциальные данные.</div>
-<div class="note" hidden id="chat-note"><b>Почему демо?</b> В длинной переписке ИИ может упустить договорённость, а в новом чате её, возможно, придётся повторить. Если вы часто переключаетесь между задачами, я рекомендую освоить Codex или Claude Code. С ними цель дня можно сохранить в файле.</div>
+<div class="note" hidden id="chat-note"><b>Почему демо?</b> В длинной переписке ИИ может упустить договорённость, а в новом чате её, возможно, придётся повторить. <a href="#agents">Вот почему я рекомендую освоить ИИ-агентов ↓</a></div>
 </div>
 <div class="preview" id="preview" hidden><textarea aria-label="Промпт для копирования" readonly></textarea><p class="status" role="status"></p></div>
 </section>
-<section class="example" id="example">
-<div><div class="kicker">Пример диалога</div><h2>Ещё одна правка?</h2>
-<p>Утром вы сказали, что хотите отправить предложение клиенту. Текст уже готов, но вы третий день переписываете вступление. Посмотрите, как один нюанс меняет ответ ИИ.</p>
-<div class="choices" role="group" aria-label="Выберите ситуацию"><button aria-pressed="true">Тяну время</button><button aria-pressed="false">Изменилась цена</button></div></div>
-<div class="chat" aria-live="polite"><div class="bubble" id="question">Давай на всякий случай придумаем ещё десять вариантов первой фразы.</div>
-<div class="bubble reply"><span class="mono">Ответ ИИ</span><div id="reply">Мы уже третий день правим вступление. Что мешает отправить текущую версию хотя бы одному клиенту?</div></div></div>
+<section class="example" id="agents" aria-labelledby="why">
+<div class="story" id="example">
+<div class="kicker">Никита Русанов · iCoach</div>
+<h2 id="why">Почему я рекомендую<br> освоить <span>ИИ-агентов</span></h2>
+<p>Допустим, я сел опубликовать один пост. Открываю новый чат с ИИ, увлекаюсь, и через два часа у меня готов контент-план на три месяца. Угадайте, что с постом?</p>
+<p>И вот тут есть одна тонкость. Когда мне так интересно, я вряд ли сам вернусь в утренний чат и задам вопрос «Слушай, а я сейчас случайно не прокрастинирую?»</p>
+<p>Поэтому я хочу, чтобы помощник сам вспомнил, о чём мы договорились утром. У ИИ-агентов вроде Codex и Claude Code для этого есть простой инструмент — обычная папка с файлами. С вашего разрешения агент запишет цель в заметку и сможет прочитать её в другом чате того же профиля.</p>
+<p><strong>Я бы начал с одного дела, которое вы давно откладываете.</strong> Для этого даже не нужно уметь программировать.</p>
+<a id="pick-agent" class="line" href="#prompts">Выбрать промпт для агента <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+</div>
+<div class="day">
+<div class="event"><div class="mono">09:10 · Первый чат</div>
+<p>«Хочу сегодня опубликовать пост. Он готов, но я всё время отвлекаюсь на планирование».</p>
+<div class="memo line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h10l5 5v15H5zM14 2v6h6M8 12h8m-8 4h5"/></svg>В заметке на сегодня — опубликовать пост</div></div>
+<div class="event"><div class="mono">14:30 · Новый чат</div>
+<div class="choices" role="group" aria-label="Выберите ситуацию"><button aria-pressed="true">Снова планирую</button><button aria-pressed="false">Нужна правка</button></div>
+<div aria-live="polite" aria-atomic="true"><p id="question">«Давай составим контент-план на ближайшие три месяца».</p>
+<div class="reply"><span class="mono">Агент</span><div id="reply">А как там утренний пост? Если он ещё в черновиках, давай сначала выпустим его. Вот и будет первая публикация из плана 😏</div></div></div></div>
+</div>
 </section>
 <section class="faq" aria-label="Вопросы и ответы">
-<details><summary>Почему я рекомендую освоить ИИ-агентов?</summary>
-<p>Представьте, что утром вы поставили цель в одном чате, а после обеда открыли другой и увлеклись новой идеей. Именно в этот момент я хочу, чтобы мой помощник вспомнил утреннюю договорённость.</p>
-<p>У агента вроде Codex или Claude Code есть рабочая папка. С вашего разрешения он может читать и менять файлы. В этой версии правило лежит в личных инструкциях, а приоритет дня — в отдельной заметке. Открыли новый чат в том же профиле — помощнику есть куда заглянуть. Поэтому я и советую освоить эти инструменты, даже если вы не пишете код.</p>
-<p>Если помощник не смог сохранить правило или прочитать заметку, рассчитывайте только на текущий разговор. Для проверки откройте новый чат и спросите «Какой у меня сегодня фокус?»</p></details>
 <details><summary>Как проверить за минуту?</summary>
-<p>Выберите демо и вставьте его в отдельный чат. На первый вопрос ответьте «Хочу отправить предложение клиенту. Оно готово, но я всё время переписываю начало».</p>
-<p>Затем напишите «Давай придумаем ещё десять вариантов первой фразы». Посмотрите, вспомнит ли ИИ, что вы хотели отправить письмо. Для проверки в другую сторону уточните «Клиент изменил объём заказа, нужно обновить цену». Теперь помощнику стоит сразу помочь с правкой.</p></details>
+<p><b>В Codex или Claude Code</b> назовите цель, дождитесь сохранения заметки и откройте новый чат в том же профиле. Спросите «Какой у меня сегодня фокус?» Если агент не смог сохранить или прочитать заметку, рассчитывайте только на текущий разговор.</p>
+<p><b>В ChatGPT или DeepSeek</b> вставьте демопромпт в отдельный чат. На первый вопрос ответьте «Хочу опубликовать пост. Он готов, но я всё время переписываю начало».</p>
+<p>Затем напишите «Давай придумаем ещё десять вариантов первой фразы». Посмотрите, вспомнит ли ИИ, что вы хотели опубликовать пост. Для проверки в другую сторону уточните «В посте ошибка, нужно исправить дату». Теперь помощнику стоит сразу помочь с правкой.</p></details>
 <details><summary>Помощник видит мой экран или пишет первым?</summary>
-<p>Этот промпт не включает наблюдение за экраном, таймер или уведомления в Telegram. Он действует, когда вы общаетесь с ИИ. Помощник может ошибиться или пропустить момент. Если вы уже позвонили клиенту, скажите ему об этом.</p>
+<p>Этот промпт не включает наблюдение за экраном, таймер или уведомления в Telegram. Он действует, когда вы общаетесь с ИИ. Помощник может ошибиться или пропустить момент. Если вы уже сделали то, о чём договорились, скажите ему об этом.</p>
 <p>В версии для агентов подсказка не должна останавливать явное поручение. В демо помощник может дождаться ответа. В обоих случаях достаточно сказать «Продолжай».</p></details>
 <details><summary>Как сменить цель или всё отключить?</summary>
 <p>В Codex или Claude Code напишите «Фокус на сегодня — …» и укажите новую цель. Команда «Без фокуса до завтра» поставит режим на паузу. В обычном чате достаточно сказать «Без коучинга».</p>
@@ -254,7 +276,8 @@ copy.onclick=()=>toClipboard(copy,field);
 $('#remove').onclick=()=>toClipboard($('#remove'),$('#uninstall'));
 function deepLink(){if(location.hash==='#demo')choose(all('.tab')[1])}
 deepLink();window.addEventListener('hashchange',deepLink);
-const scenes=[[$('#question').textContent,$('#reply').textContent],['Клиент уменьшил заказ с 10 до 6 консультаций. Каждая стоит 5 000 ₽. Обнови цену в письме.','Вот строка для замены. «Стоимость шести консультаций составит 30 000 ₽. Цена одной консультации останется прежней — 5 000 ₽».']];
+const scenes=[[$('#question').textContent,$('#reply').textContent],['«В посте сказано, что встреча в пятницу. Её перенесли на субботу, на 12:00. Перепиши первую фразу».','«Встречаемся в субботу в 12:00». Если читатели уже видели старую дату, лучше сразу упомянуть перенос с пятницы.']];
+$('#pick-agent').addEventListener('click',()=>choose($('.tab')));
 all('.choices button').forEach((b,i)=>b.onclick=()=>{
  all('.choices button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
  [$('#question').textContent,$('#reply').textContent]=scenes[i];
